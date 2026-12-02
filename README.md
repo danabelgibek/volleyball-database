@@ -57,6 +57,6 @@ Scripts must run in this order (data depends on the schema, queries depend on th
 - **Subqueries** (16–22): correlated and nested subqueries
 - **JOIN + aggregation** (23–30): funding per industry, sets won per team, and more
 
-## Author
+## Team
 
-Belgibek Dana
+This was a team project. **My role (Belgibek Dana): designing the relational schema (ER diagram) and normalizing it from 1NF to 3NF.**
